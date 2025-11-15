@@ -1,0 +1,488 @@
+/* 全域設定 */
+:root {
+
+    --color-main-dark: #353434; 
+    --color-light-bg: #e7e7e2; 
+    --color-mid-bg: #9e9a96; 
+    --color-deeper-mid-bg: #86837F; 
+    --color-accent: #70655c; 
+}
+
+body {
+    background-color: var(--color-light-bg); 
+    margin: 0;
+    padding: 0; 
+    font-family: Arial, sans-serif;
+    color: var(--color-main-dark); 
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.top-page-nav {
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    background-color: var(--color-deeper-mid-bg); 
+    padding: 8px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid var(--color-main-dark);
+}
+
+.nav-links-container {
+    display: flex;
+    justify-content: center; 
+    max-width: 800px; 
+    margin: 0 auto;
+    gap: 20px; 
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--color-main-dark); 
+    font-size: 18px; 
+    font-weight: normal; 
+    padding: 5px 15px; 
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--color-light-bg); 
+}
+
+.nav-divider {
+    color: var(--color-main-dark); 
+    font-size: 20px;
+    margin: 0 5px;
+    align-self: center;
+}
+
+.page-section {
+    max-width: 1000px; 
+    margin: 50px auto; 
+    padding: 20px;
+}
+
+.section-content {
+    margin-top: 0; 
+}
+
+.skill-section-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--color-main-dark); 
+    text-align: left;
+    margin: 0 0 15px 0; 
+    padding-left: 20px; 
+    border-bottom: none; 
+}
+
+header {
+    background-color: var(--color-mid-bg); 
+    padding: 0; 
+    margin-bottom: 0; 
+}
+
+.profile-container {
+    max-width: 900px; 
+    margin: 0 auto; 
+    
+    display: flex; 
+    flex-direction: row; 
+    align-items: flex-end; 
+    
+    padding: 75px 0; 
+    
+    justify-content: center; 
+    transform: translateX(-40px); 
+}
+
+.photo-section {
+    flex-shrink: 0;
+    width: 60%; 
+    background-color: var(--color-mid-bg); 
+    padding: 0; 
+    display: flex;
+    align-items: flex-end; 
+    justify-content: flex-end; 
+    padding-right: 30px; 
+}
+
+.profile-photo-ring {
+    width: 250px; 
+    height: 250px; 
+    border-radius: 50%;
+    border: 2px solid var(--color-main-dark); 
+    overflow: hidden;
+    display: flex;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: 50%; 
+}
+
+.info-content-wrapper {
+    flex-grow: 1; 
+    width: 40%; 
+    background-color: var(--color-mid-bg); 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    align-items: flex-start; 
+    text-align: left;
+    padding: 0 70px 0 0; 
+    color: var(--color-main-dark); 
+}
+
+.info-section {
+    flex-grow: 0; 
+    margin: 0; 
+    padding: 0; 
+}
+
+.main-name-title {
+    font-size: 32px; 
+    font-weight: bold;
+    color: var(--color-main-dark); 
+    margin: 0 0 5px 0;
+}
+
+.info-line {
+    font-size: 16px; 
+    color: var(--color-main-dark); 
+    margin: 5px 0;
+}
+
+.social-icons {
+    max-width: none;
+    margin: 8px 0 0 0; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    gap: 15px; 
+    padding: 0; 
+}
+
+.social-icon-img {
+    width: 32px; 
+    height: 32px;
+    transition: transform 0.2s;
+    border-radius: 50%; 
+    object-fit: cover; 
+    display: block; 
+}
+
+.social-icons a:hover .social-icon-img {
+    transform: scale(1.15); 
+}
+
+.separator-line {
+    display: none; 
+}
+
+.about-me-section-wrapper {
+    max-width: 100%; 
+    margin: 0 auto 50px auto; 
+    background-color: var(--color-mid-bg); 
+    padding-bottom: 30px; 
+    border-radius: 0;
+}
+
+.about-me-text-block {
+    max-width: 800px; 
+    margin: 0 auto;
+    padding: 30px 0 0 0; 
+    transform: none; 
+}
+
+.block-title {
+    font-size: 28px; 
+    font-weight: bold; 
+    color: var(--color-main-dark); 
+    margin-bottom: 15px;
+    text-align: left; 
+    margin-left: 0; 
+    padding-left: 30px; 
+    border-bottom: none; 
+    width: 100%; 
+    margin-right: auto; 
+}
+
+.about-me-content-box {
+    border: 1px solid var(--color-main-dark); 
+    background-color: var(--color-light-bg); 
+    padding: 20px;
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about-me-content {
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-main-dark); 
+}
+
+.about-me-content .first-line {
+    font-weight: bold;
+    font-size: 16px;
+}
+.about-me-content .first-line::first-letter {
+    font-size: 3em; 
+    line-height: 1em; 
+    float: left; 
+    margin-right: 5px; 
+    font-weight: bold;
+    color: var(--color-main-dark); 
+}
+
+.experience-header {
+    max-width: 800px;
+    margin: 50px auto 30px;
+    display: flex;
+    justify-content: space-between;/*兩端對齊，空間平均分佈在項目之間*/
+    align-items: center;
+    padding: 0; 
+}
+
+.experience-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    margin-left: 30px; 
+    color: var(--color-main-dark);
+}
+
+.hamburger-menu-container {
+    position: relative;
+    display: inline-block;
+    margin-right: 30px; 
+    align-self: center; 
+}
+.hamburger-btn {
+    font-size: 40px; 
+    background: none;
+    border: none;
+    cursor: pointer;/*表這個元素是可以點擊的*/
+    color: var(--color-main-dark); 
+}
+.submenu {
+    position: absolute;
+    top: 100%;
+    right: 0; 
+    background-color: var(--color-light-bg); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 50;/* 堆疊順序：設定層級 50，確保它覆蓋在大部分元素之上 */
+    display: none;
+    flex-direction: column;
+    border-radius: 5px;
+    min-width: 180px; 
+}
+.submenu button {
+    padding: 15px 20px; 
+    font-size: 18px; 
+    border: none;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+    white-space: nowrap;/* 強制單行顯示 */
+    color: var(--color-main-dark);
+}
+.submenu button:hover {
+    background-color: var(--color-mid-bg); 
+}
+
+.experience-content-wrapper {
+    max-width: 800px; 
+    margin: 30px auto; 
+}
+
+.single-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    margin: 0 auto 30px auto; 
+    transition: box-shadow 0.3s, transform 0.3s ease; 
+    width: 800px; 
+}
+.single-card-link:hover {
+    box-shadow: 0 6px 15px rgba(112, 101, 92, 0.4); 
+    transform: scale(1.02); 
+}
+
+.experience-card {
+    background-color: var(--color-light-bg); 
+    border: 1px solid var(--color-mid-bg); 
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex; 
+    height: 300px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-container {
+    width: 40%; 
+    height: 100%; 
+    overflow: hidden; 
+    position: relative; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    padding: 15px; 
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.carousel-item {
+    min-width: 100%; 
+    height: 100%;
+    max-width: 100%; 
+    max-height: 100%; 
+    width: auto; 
+    height: auto; 
+    object-fit: contain; 
+    display: none; 
+    transition: none; 
+    margin: auto; 
+}
+
+.carousel-item.active-slide {
+    display: block; 
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(53, 52, 52, 0.6); 
+    color: var(--color-light-bg); 
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;/* 確保提示框在其他內容之上 */
+    opacity: 0; /* 預設是看不見的 (隱藏) */
+    transition: opacity 0.3s;
+}
+
+.carousel-control.prev { left: 0; border-radius: 0 5px 5px 0; }
+.carousel-control.next { right: 0; border-radius: 5px 0 0 5px; }
+
+.single-card-link:hover .carousel-control {
+    opacity: 1; 
+}
+
+.card-text {
+    width: 60%; 
+    padding: 20px;
+    text-align: left;
+    overflow: hidden;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+}
+
+.card-subtitle {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    color: var(--color-accent); 
+}
+
+.card-description-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-main-dark); 
+    text-align: justify;
+    flex-grow: 1;/*比例就是1:1:1，因此它們會等分剩餘空間*/ 
+}
+
+.skill-content-container {
+    padding: 30px;
+    background-color: var(--color-mid-bg); 
+    border-radius: 15px; 
+    margin-top: 0; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    max-width: none; 
+    margin: 0 auto;
+}
+
+.skill-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.skill-card {
+    text-align: center;
+    max-width: 250px;
+}
+
+.skill-chart-ring {
+    width: 150px; 
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    
+    /*背景漸變設定：創建圓形程度比例條*/
+    background: conic-gradient(
+        var(--color-main-dark) 0deg, /* 進度色 (深色) */
+        var(--color-light-bg) 0deg /* 背景色 (淺色)*/
+    );
+    
+    --rotation: 0deg;/*控制進度條或圖案的起始/結束角度*/
+    transition: background 1.5s ease-out; 
+}
+
+.skill-percentage {
+    width: 120px; 
+    height: 120px;
+    border-radius: 50%;
+    background-color: var(--color-light-bg); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px; 
+    font-weight: bold;
+    color: var(--color-main-dark); 
+}
+
+.skill-name {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--color-main-dark); 
+}
+
+.skill-description {
+    font-size: 14px;
+    color: var(--color-main-dark); 
+    text-align: justify;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+    background-color: var(--color-mid-bg); 
+}
+
+footer h5 {
+    color: var(--color-main-dark); 
+    font-size: 12px;
+    margin: 0;
+}

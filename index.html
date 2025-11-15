@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>個人履歷 - 郭宜庭</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <nav class="top-page-nav">
+        <div class="nav-links-container">
+            <a href="#about-me-section" class="nav-link">自我介紹</a>
+            <span class="nav-divider">|</span>
+            <a href="#experience-section" class="nav-link">個人經驗</a>
+            <span class="nav-divider">|</span>
+            <a href="#skills-section" class="nav-link">專業技能</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="profile-container">
+            <div class="photo-section">
+                <div class="profile-photo-ring">
+                    <img src="image/photo.jpg" alt="大頭照" class="profile-photo">
+                </div>
+            </div>
+            
+            <div class="info-content-wrapper">
+                
+                <div class="info-section">
+                    <h1 class="main-name-title">郭宜庭</h1>
+                    <p class="info-line major-line">中原大學—資訊管理學系</p>
+                    <p class="info-line">2005/11/23</p>
+                    <p class="info-line">現居桃園市</p>
+                    <p class="info-line">0905-127-050</p>
+                </div>
+                
+                <nav class="social-icons">
+                    <a href="https://www.facebook.com/share/1BkuRypnzH/" target="_blank" title="Facebook">
+                        <img src="image/fb.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/yiiii_ttt?igsh=MTZjNmMwbTJhdzlmaA==" target="_blank" title="Instagram">
+                        <img src="image/ig.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://line.me/ti/p/t_eZPhg0g4" target="_blank" title="Line">
+                        <img src="image/Line-1.jpg" alt="Line" class="social-icon-img">
+                    </a>
+                    <a href="mailto:yiting.3211@gmail.com" target="_blank" title="Email">
+                        <img src="image/mail.jpg" alt="Email" class="social-icon-img">
+                    </a>
+                </nav>
+                <div class="separator-line"></div> </div>
+        </div>
+        
+        <div class="about-me-section-wrapper">
+            <div class="about-me-text-block" id="about-me-section">
+                <h2 class="block-title">自我介紹</h2>
+                <div class="about-me-content-box">
+                    <p class="about-me-content">
+                        <span class="first-line">「念念相續，無有間斷，身語意業，無有疲厭。」</span>我將這份不屈的韌性視為對自身的自我要求，相信真正的成就來自於持續克服困難。我的個性慢熱而沉穩，在文學和社會學等有興趣的領域中培養出深度思考的習慣。在群體中，我能展現冷靜分析能力與強烈責任心。一旦確立目標，必以「無有疲厭」的態度，堅毅地推動任務，直至實現最終承諾。
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+    </header>
+
+    <section class="page-section" id="experience-section">
+        <div class="experience-header">
+            <h2 class="experience-title">個人經驗</h2>
+            <div class="hamburger-menu-container">
+                <button class="hamburger-btn" onclick="toggleSubMenu(this)">☰</button>
+                <div class="submenu">
+                    <button onclick="displayExperience('society-content', this)">社團經歷</button>
+                    <button onclick="displayExperience('award-content', this)">獎項及證書</button>
+                    <button onclick="displayExperience('skill-test-content', this)">技能檢定</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="experience-content-wrapper">
+            
+            <div id="society-content" class="sub-experience-content active-sub-content">
+                
+                <div class="single-card-link"> <div class="experience-card" data-card-id="exp1">
+                    <div class="card-img-container carousel">
+                        <div class="carousel-inner">
+                            <img src="image/RGA.jpg" alt="PIC 1" class="carousel-item active-slide">
+                        </div>
+                    </div>
+                    <div class="card-text">
+                        <h3 class="card-subtitle">康輔社社員</h3>
+                        <p class="card-description-text">高一時抱持著想讓自己變得外向的決心而參加康輔社，雖說個性上並沒有太大的變化，卻認知到自己內斂而沉穩的性格也是值得欣賞的一部分。此外，在由學長姐每堂不同主題社課的帶領下，漸漸觀察到不同的遊戲設計所能達到的群體互動程度，同時在和不同性格的同儕合作互動中，摸索到自身在團隊中的定位及價值。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="single-card-link"> <div class="experience-card" data-card-id="exp2">
+                    <div class="card-img-container carousel">
+                        <div class="carousel-inner">
+                            <img src="image/fair.jpg" alt="picture 1" class="carousel-item active-slide">
+                            <img src="image/fair-1.jpg" alt="picture 2" class="carousel-item">
+                            <img src="image/fair-2.jpg" alt="picture 3" class="carousel-item">
+                            <img src="image/AS.jpg" alt="picture 4" class="carousel-item">
+                        </div>
+                        <button class="carousel-control prev" onclick="changeSlide(event, 'exp2', -1)">&#10094;</button>
+                        <button class="carousel-control next" onclick="changeSlide(event, 'exp2', 1)">&#10095;</button>
+                    </div>
+                    <div class="card-text">
+                        <h3 class="card-subtitle">學生會公關部部員</h3>
+                        <p class="card-description-text">負責的業務有聯合特約(針對校園附近的商家做優惠提供及社群曝光的互惠)、文創市集及愛心傘。以他者的角度去思考、發想企劃並執行，從中學到各項細流安排、廠商接洽再到相關人物力的配置。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="single-card-link"> <div class="experience-card" data-card-id="exp3">
+                    <div class="card-img-container carousel">
+                        <div class="carousel-inner">
+                            <img src="image/tea-p.jpg" alt="activity 1" class="carousel-item active-slide">
+                            <img src="image/tea.jpg" alt="activity 2" class="carousel-item">
+                            <img src="image/tea-1.jpg" alt="activity 3" class="carousel-item">
+                            <img src="image/tea-2.jpg" alt="activity 4" class="carousel-item">
+                            <img src="image/tea-3.jpg" alt="activity 5"class="carousel-item">
+                            <img src="image/r.jpg" alt="activity 6" class="carousel-item">
+                        </div>
+                        <button class="carousel-control prev" onclick="changeSlide(event, 'exp3', -1)">&#10094;</button>
+                        <button class="carousel-control next" onclick="changeSlide(event, 'exp3', 1)">&#10095;</button>
+                    </div>
+                    <div class="card-text">
+                        <h3 class="card-subtitle">學生會人資處處長</h3>
+                        <p class="card-description-text">舉辦過新生茶會及迎新招募，以多面向宣傳方式及創新文案，成功籌辦兩場共約六十人的茶會並收到近四十份面試報名表單。而作為人力管理層級的幹部，更讓我有不同於部員時的角度，須不斷思考自身職責，以及能帶給部員的經驗與價值。同時間也能推進自己不斷去進步，力求對於自身的職位和自己，持續抱持向上的精神!</p>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+            <div id="award-content" class="sub-experience-content" style="display: none;">
+                
+                <div class="single-card-link"> <div class="experience-card" data-card-id="award1">
+                        <div class="card-img-container carousel">
+                            <div class="carousel-inner">
+                                <img src="image/113-1PA.jpg" alt="113-1PA" class="carousel-item active-slide">
+                            </div>
+                        </div>
+                        <div class="card-text">
+                            <h3 class="card-subtitle">113-1資管系書卷獎</h3>
+                            <p class="card-description-text">在學期間成績優異，獲得資訊管理學系書卷獎肯定，保持專業知識領域領先。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-card-link"> <div class="experience-card" data-card-id="award2">
+                       <div class="card-img-container carousel">
+                            <div class="carousel-inner">
+                                <img src="image/AC.jpg" alt="AC" class="carousel-item active-slide">
+                            </div>
+                        </div>
+                        <div class="card-text">
+                            <h3 class="card-subtitle">閱讀心得特優</h3>
+                            <p class="card-description-text">高一的寒假作業進一步深入探討文字與我們世代的關係，最後獲得特優的殊榮。</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="skill-test-content" class="sub-experience-content" style="display: none;">
+                <div class="single-card-link"> <div class="experience-card" data-card-id="skill1">
+                        <div class="card-img-container carousel">
+                            <div class="carousel-inner">
+                                <img src="image/TOEIC.jpg" alt="TOEIC" class="carousel-item active-slide">
+                            </div>
+                        </div>
+                        <div class="card-text">
+                            <h3 class="card-subtitle">英文檢定證明</h3>
+                            <p class="card-description-text">通過多益 (TOEIC) 考試，成績達 605 分，具備優異的商務英語溝通能力。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" id="skills-section">
+        
+        <h2 class="block-title skill-section-title">專業技能</h2>
+        
+        <div class="skill-content-container section-content">
+            <div class="skill-grid">
+                
+                <div class="skill-card">
+                    <div class="skill-chart-ring" data-skill="Java" data-percentage="70">
+                        <span class="skill-percentage">0%</span>
+                    </div>
+                    <h3 class="skill-name">Java</h3>
+                    <p class="skill-description">掌握 Java SE 核心概念與物件導向設計 (OOP)，具備 Spring Boot 基礎應用開發經驗。</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-chart-ring" data-skill="Python" data-percentage="70">
+                        <span class="skill-percentage">0%</span>
+                    </div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-description">熟悉 Python 基礎語法與常用函式庫（如 NumPy/Pandas），能進行資料處理及自動化腳本編寫。</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-chart-ring" data-skill="HTML" data-percentage="75">
+                        <span class="skill-percentage">0%</span>
+                    </div>
+                    <h3 class="skill-name">HTML</h3>
+                    <p class="skill-description">熟練運用 HTML5 標籤及語義化結構，可獨立完成網頁基本框架設計與結構佈局。</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <h5>Copyrightht @ yiting All rights reserved</h5>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
